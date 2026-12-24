@@ -1,0 +1,21 @@
+{
+  "name": "@setandsignal/growth-core",
+  "version": "0.1.0",
+  "description": "Zero-dependency Strategy Compiler, Beyond-CTR outcome metrics, and Weekly Retro engine.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./goals": "./src/goals.ts",
+    "./compiler": "./src/compiler.ts",
+    "./metrics": "./src/metrics.ts",
+    "./retro": "./src/retro.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/growth-core.test.mjs",
+    "vendor": "node scripts/vendor.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
