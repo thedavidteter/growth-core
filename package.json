@@ -9,10 +9,11 @@
     "./goals": "./src/goals.ts",
     "./compiler": "./src/compiler.ts",
     "./metrics": "./src/metrics.ts",
-    "./retro": "./src/retro.ts"
+    "./retro": "./src/retro.ts",
+    "./app-presets": "./src/app-presets.ts"
   },
   "scripts": {
-    "test": "node --experimental-strip-types --test test/growth-core.test.mjs",
+    "test": "node --experimental-strip-types --test test/growth-core.test.mjs test/app-presets.test.mjs",
     "vendor": "node scripts/vendor.mjs"
   },
   "engines": {
