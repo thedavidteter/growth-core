@@ -108,7 +108,7 @@ export const PLAYBOOK_PRESETS: Readonly<Record<PlaybookPresetId, Readonly<{
     },
     budget: {
       reinvestOn: true,
-      basis: 'net',
+      basis: 'net' as const,
       share: 0.5,
       stopFillPct: 0.8,
       weeklyCapUsd: 40,
@@ -138,7 +138,7 @@ export const PLAYBOOK_PRESETS: Readonly<Record<PlaybookPresetId, Readonly<{
     },
     budget: {
       reinvestOn: true,
-      basis: 'net',
+      basis: 'net' as const,
       share: 0.25,
       stopFillPct: 0.85,
       weeklyCapUsd: 150,
@@ -168,7 +168,7 @@ export const PLAYBOOK_PRESETS: Readonly<Record<PlaybookPresetId, Readonly<{
     },
     budget: {
       reinvestOn: false,
-      basis: 'net',
+      basis: 'net' as const,
       share: 0.2,
       stopFillPct: 1,
       weeklyCapUsd: 200,
@@ -198,7 +198,7 @@ export const PLAYBOOK_PRESETS: Readonly<Record<PlaybookPresetId, Readonly<{
     },
     budget: {
       reinvestOn: true,
-      basis: 'net',
+      basis: 'net' as const,
       share: 0.35,
       stopFillPct: 0.85,
       weeklyCapUsd: 100,
